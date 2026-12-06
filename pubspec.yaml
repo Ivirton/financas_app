@@ -1,0 +1,27 @@
+name: financas_app
+description: Controle de receitas e despesas com Flutter e SQLite.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  sqflite: ^2.3.3          # Banco de dados SQLite do Android
+  path: ^1.9.0             # Monta o caminho do arquivo do banco
+  provider: ^6.1.2         # Gerenciamento de estado
+  intl: ">=0.19.0 <1.0.0"  # Datas e moeda em pt-BR
+  path_provider: ^2.1.4    # Pasta temporária para exportar o CSV
+  share_plus: ^10.1.4      # Compartilhar o arquivo exportado
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
